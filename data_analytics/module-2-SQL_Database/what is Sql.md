@@ -1,20 +1,20 @@
-# what is SQL ?
+# what is SQL ? 
 
 1. SQL stands for **structured query language**
 2. SQL used for create database | tables structured  
-3. SQL is a case insenstive query language
-**examples**
+3. SQL is a case insenstive query language 
+**examples** 
 ```
 insert | INSERT | Insert
 ```
 4. SQL is used to create structured of database and tables via its **query or command**
-5. SQL is create logics and functional
+5. SQL is create logics and functional 
 6. SQL execute query 
 7. SQL create views or index to fast load data 
-8. SQL create a structured data 
+8. SQL create a structured data  
 
 **structured data formate column and rows**
-**examples**
+**examples** 
 
 |   id      |   name       |     age     |    address     |
 |-----------|--------------|-------------|----------------|

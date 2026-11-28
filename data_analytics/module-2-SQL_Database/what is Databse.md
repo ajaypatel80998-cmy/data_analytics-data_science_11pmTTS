@@ -1,5 +1,5 @@
 
-## What is a Database?
+## What is a Database?    
 
 A database is an organized collection of data that is stored electronically in a way that makes it easy to:
 - store

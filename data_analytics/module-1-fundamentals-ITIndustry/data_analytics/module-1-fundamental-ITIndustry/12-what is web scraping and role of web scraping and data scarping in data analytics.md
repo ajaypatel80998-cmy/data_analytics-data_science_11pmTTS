@@ -18,7 +18,7 @@
 
 ---
 
-# Common Tools & Technologies Used
+# Common Tools & Technologies Used  
 
 * **Python Libraries** – BeautifulSoup, Scrapy, Selenium
 * **Browser Automation** – Selenium, Playwright (for JavaScript-heavy sites)

@@ -10,7 +10,7 @@ Agile was formalized in **2001** through the **Agile Manifesto**, created by a g
 
 # The Agile Manifesto — 4 Core Values
 
-Agile is built on **4 fundamental values**:
+Agile is built on **4 fundamental values**: 
 
 1. **Individuals and interactions** over processes and tools
 2. **Working software** over comprehensive documentation
